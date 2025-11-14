@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre el fascinante mundo de la fotografía digital">
+    <title>Mundo Fotografía - Aprende y Crea</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Link de accesibilidad -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Header con navegación -->
+    <header role="banner">
+        <nav role="navigation" aria-label="Navegación principal">
+            <h1> Mundo Fotografía</h1>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="explorar.html">Explorar Cursos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="agregar.html">Agregar Curso</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        <!-- Sección Hero -->
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <h2 id="hero-title">Captura Momentos Inolvidables</h2>
+            <p>Aprende fotografía desde cero con nuestros cursos profesionales. Descubre técnicas, trucos y secretos que transformarán tus fotos en obras de arte.</p>
+            <a href="explorar.html" class="btn btn-primary">Explorar Cursos</a>
+            <a href="#contacto" class="btn btn-secondary">Contáctanos</a>
+        </section>
+
+        <!-- Sección de tarjetas -->
+        <section class="cards" aria-label="Nuestros servicios">
+            <article class="card">
+                <h3>Fotografía Básica</h3>
+                <p>Aprende los fundamentos de la fotografía: exposición, composición y manejo de tu cámara.</p>
+                <a href="#" class="card-link">Más información →</a>
+            </article>
+
+            <article class="card">
+                <h3>Edición Profesional</h3>
+                <p>Domina herramientas como Lightroom y Photoshop para llevar tus fotografías al siguiente nivel profesional.</p>
+                <a href="#" class="card-link">Más información →</a>
+            </article>
+
+            <article class="card">
+                <h3>Fotografía de Retrato</h3>
+                <p>Especialízate en capturar la esencia de las personas con técnicas avanzadas de iluminación y posado.</p>
+                <a href="#" class="card-link">Más información →</a>
+            </article>
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section class="form-section" id="contacto" aria-labelledby="form-title">
+            <h2 id="form-title">Contáctanos</h2>
+            <form action="#" method="post" aria-label="Formulario de contacto">
+                <div>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required aria-required="true" placeholder="Ej: Juan Pérez">
+                </div>
+
+                <div>
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required aria-required="true" placeholder="tu@email.com">
+                </div>
+
+                <div>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" required aria-required="true" placeholder="Escribe tu consulta aquí..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2024 Mundo Fotografía. Todos los derechos reservados.</p>
+        <p>Síguenos en nuestras redes: 
+            <a href="#">Instagram</a> | 
+            <a href="#">Facebook</a> | 
+            <a href="#">YouTube</a>
+        </p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora nuestra colección completa de cursos de fotografía">
+    <title>Explorar Cursos - Mundo Fotografía</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Link de accesibilidad -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Header con navegación -->
+    <header role="banner">
+        <nav role="navigation" aria-label="Navegación principal">
+            <h1> Mundo Fotografía</h1>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="explorar.html" class="active">Explorar Cursos</a></li>
+                <li><a href="index.html#galeria">Galería</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="main-content" role="main">
+        
+        <!-- Sección Hero de Explorar -->
+        <section class="explore-hero">
+            <h2>Explora Nuestros Cursos</h2>
+            <p>Encuentra el curso perfecto para llevar tu fotografía al siguiente nivel</p>
+        </section>
+
+        <!-- Filtros y Búsqueda -->
+        <section class="filters-section" aria-label="Filtros de búsqueda">
+            <div class="search-bar">
+                <input 
+                    type="search" 
+                    placeholder="🔍 Buscar cursos por nombre o tema..." 
+                    aria-label="Buscar cursos"
+                    class="search-input">
+            </div>
+
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="filter-category">Categoría:</label>
+                    <select id="filter-category" aria-label="Filtrar por categoría">
+                        <option value="">Todas las categorías</option>
+                        <option value="basico">Fotografía Básica</option>
+                        <option value="retrato">Retrato</option>
+                        <option value="paisaje">Paisajes</option>
+                        <option value="nocturna">Nocturna</option>
+                        <option value="macro">Macro</option>
+                        <option value="edicion">Edición</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-level">Nivel:</label>
+                    <select id="filter-level" aria-label="Filtrar por nivel">
+                        <option value="">Todos los niveles</option>
+                        <option value="principiante">Principiante</option>
+                        <option value="intermedio">Intermedio</option>
+                        <option value="avanzado">Avanzado</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-price">Precio:</label>
+                    <select id="filter-price" aria-label="Filtrar por precio">
+                        <option value="">Cualquier precio</option>
+                        <option value="gratis">Gratis</option>
+                        <option value="0-50">$0 - $40.000</option>
+                        <option value="50-100">$40.000 - $80.000</option>
+                        <option value="100+">Más de $80.000</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid de Cursos -->
+        <section class="courses-grid" aria-label="Lista de cursos disponibles">
+            
+            <!-- Curso 1 -->
+            <article class="course-card">
+                <div class="course-badge principiante">Principiante</div>
+                <div class="course-image curso1-bg">
+                    <span class="course-icon">📸</span>
+                </div>
+                <div class="course-content">
+                    <h3>Fotografía Digital para Principiantes</h3>
+                    <p class="course-description">Aprende los fundamentos de la fotografía digital desde cero. Domina tu cámara y captura imágenes impresionantes.</p>
+                    
+                    <div class="course-info">
+                        <span class="info-item">⏱️ 15 horas</span>
+                        <span class="info-item">👨‍🏫 María González</span>
+                        <span class="info-item">⭐ 4.8 (320)</span>
+                    </div>
+
+                    <div class="course-features">
+                        <span class="feature">✓ Certificado</span>
+                        <span class="feature">✓ Materiales</span>
+                        <span class="feature">✓ Soporte</span>
+                    </div>
+
+                    <div class="course-footer">
+                        <span class="course-price">$49.000</span>
+                        <a href="#" class="btn btn-primary btn-small">Ver Detalles</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Curso 2 -->
+            <article class="course-card">
+                <div class="course-badge intermedio">Intermedio</div>
+                <div class="course-image curso2-bg">
+                    <span class="course-icon">👤</span>
+                </div>
+                <div class="course-content">
+                    <h3>Maestría en Fotografía de Retrato</h3>
+                    <p class="course-description">Técnicas avanzadas de iluminación, posado y composición para crear retratos profesionales impactantes.</p>
+                    
+                    <div class="course-info">
+                        <span class="info-item">⏱️ 25 horas</span>
+                        <span class="info-item">👨‍🏫 Carlos Méndez</span>
+                        <span class="info-item">⭐ 4.9 (580)</span>
+                    </div>
+
+                    <div class="course-features">
+                        <span class="feature">✓ Certificado</span>
+                        <span class="feature">✓ Materiales</span>
+                        <span class="feature">✓ Soporte</span>
+                    </div>
+
+                    <div class="course-footer">
+                        <span class="course-price">$60.000</span>
+                        <a href="#" class="btn btn-primary btn-small">Ver Detalles</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Curso 3 -->
+            <article class="course-card">
+                <div class="course-badge avanzado">Avanzado</div>
+                <div class="course-image curso3-bg">
+                    <span class="course-icon">🌄</span>
+                </div>
+                <div class="course-content">
+                    <h3>Fotografía de Paisajes Épicos</h3>
+                    <p class="course-description">Captura la majestuosidad de la naturaleza. Técnicas de composición, uso de filtros y edición avanzada.</p>
+                    
+                    <div class="course-info">
+                        <span class="info-item">⏱️ 30 horas</span>
+                        <span class="info-item">👨‍🏫 Laura Sánchez</span>
+                        <span class="info-item">⭐ 5.0 (412)</span>
+                    </div>
+
+                    <div class="course-features">
+                        <span class="feature">✓ Certificado</span>
+                        <span class="feature">✓ Materiales</span>
+                        <span class="feature">✓ Soporte</span>
+                    </div>
+
+                    <div class="course-footer">
+                        <span class="course-price">$70.000</span>
+                        <a href="#" class="btn btn-primary btn-small">Ver Detalles</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Curso 4 -->
+            <article class="course-card">
+                <div class="course-badge principiante">Principiante</div>
+                <div class="course-image curso4-bg">
+                    <span class="course-icon">🎨</span>
+                </div>
+                <div class="course-content">
+                    <h3>Edición en Lightroom desde Cero</h3>
+                    <p class="course-description">Domina Adobe Lightroom y transforma tus fotos con técnicas profesionales de edición y retoque.</p>
+                    
+                    <div class="course-info">
+                        <span class="info-item">⏱️ 18 horas</span>
+                        <span class="info-item">👨‍🏫 Pedro Ramírez</span>
+                        <span class="info-item">⭐ 4.7 (256)</span>
+                    </div>
+
+                    <div class="course-features">
+                        <span class="feature">✓ Certificado</span>
+                        <span class="feature">✓ Materiales</span>
+                    </div>
+
+                    <div class="course-footer">
+                        <span class="course-price">$89.000</span>
+                        <a href="#" class="btn btn-primary btn-small">Ver Detalles</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Curso 5 -->
+            <article class="course-card">
+                <div class="course-badge intermedio">Intermedio</div>
+                <div class="course-image curso5-bg">
+                    <span class="course-icon">🌙</span>
+                </div>
+                <div class="course-content">
+                    <h3>Fotografía Nocturna y Astrofotografía</h3>
+                    <p class="course-description">Captura la belleza de la noche: estrellas, vía láctea, auroras boreales y escenas urbanas nocturnas.</p>
+                    
+                    <div class="course-info">
+                        <span class="info-item">⏱️ 22 horas</span>
+                        <span class="info-item">👨‍🏫 Ana Torres</span>
+                        <span class="info-item">⭐ 4.9 (389)</span>
+                    </div>
+
+                    <div class="course-features">
+                        <span class="feature">✓ Certificado</span>
+                        <span class="feature">✓ Materiales</span>
+                        <span class="feature">✓ Soporte</span>
+                    </div>
+
+                    <div class="course-footer">
+                        <span class="course-price">$79.000</span>
+                        <a href="#" class="btn btn-primary btn-small">Ver Detalles</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Curso 6 -->
+            <article class="course-card">
+                <div class="course-badge avanzado">Avanzado</div>
+                <div class="course-image curso6-bg">
+                    <span class="course-icon">🔬</span>
+                </div>
+                <div class="course-content">
+                    <h3>Macrofotografía Profesional</h3>
+                    <p class="course-description">Explora el mundo microscópico. Técnicas especializadas para fotografiar insectos, flores y detalles mínimos.</p>
+                    
+                    <div class="course-info">
+                        <span class="info-item">⏱️ 20 horas</span>
+                        <span class="info-item">👨‍🏫 Roberto Silva</span>
+                        <span class="info-item">⭐ 4.8 (198)</span>
+                    </div>
+
+                    <div class="course-features">
+                        <span class="feature">✓ Certificado</span>
+                        <span class="feature">✓ Materiales</span>
+                    </div>
+
+                    <div class="course-footer">
+                        <span class="course-price">$100.000</span>
+                        <a href="#" class="btn btn-primary btn-small">Ver Detalles</a>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <h2>¿No encuentras lo que buscas?</h2>
+            <p>Escribinos y en breve nos ponemos en contacto con usted</p>
+            <a href="index.html#contacto" class="btn btn-primary">Contactanos</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2024 Mundo Fotografía. Todos los derechos reservados.</p>
+        <p>Síguenos en nuestras redes: 
+            <a href="#">Instagram</a> | 
+            <a href="#">Facebook</a> | 
+            <a href="#">YouTube</a>
+        </p>
+    </footer>
+</body>
+</html>
